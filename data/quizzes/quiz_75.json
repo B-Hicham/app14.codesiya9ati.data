@@ -2,14 +2,14 @@
   "id": 75,
   "title": "Quiz 75",
   "questionCount": 40,
-  "previewImage": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_1.jpg",
+  "previewImage": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_1.jpg",
   "source": "siya9ati_v2",
   "questions": [
     {
       "id": 1,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_1.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_1.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_1.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_1.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_1.mp3",
       "description": "يمكن لي التوقف على طول الرصيف",
       "answer": [
@@ -27,9 +27,9 @@
     },
     {
       "id": 2,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_2.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_2.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_2.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_2.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_2.mp3",
       "description": "هاد السيارة فوضعية مناسبة للتوقف",
       "answer": [
@@ -47,9 +47,9 @@
     },
     {
       "id": 3,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_3.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_3.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_3.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_3.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_3.mp3",
       "description": "يمكن لي نتوقف على ليمن",
       "answer": [
@@ -76,9 +76,9 @@
     },
     {
       "id": 4,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_4.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_4.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_4.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_4.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_4.mp3",
       "description": "من بعد هاذ العلامة يمكن لي نتوقف",
       "answer": [
@@ -97,9 +97,9 @@
     },
     {
       "id": 5,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_5.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_5.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_5.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_5.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_5.mp3",
       "description": "من الواجب علي نكون على ليمن ديال هاذ الخط",
       "answer": [
@@ -126,9 +126,9 @@
     },
     {
       "id": 6,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_6.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_6.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_6.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_6.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_6.mp3",
       "description": "يمكن لي التوقف على الجنب ليمن ديال الطريق مباشرة من بعد راس العقبة",
       "answer": [
@@ -146,9 +146,9 @@
     },
     {
       "id": 7,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_7.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_7.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_7.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_7.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_7.mp3",
       "description": "يمكن لي نتوقف",
       "answer": [
@@ -175,9 +175,9 @@
     },
     {
       "id": 8,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_8.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_8.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_8.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_8.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_8.mp3",
       "description": "هاد الشاحنة واقفة بالشكل الصحيح",
       "answer": [
@@ -195,9 +195,9 @@
     },
     {
       "id": 9,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_9.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_9.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_9.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_9.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_9.mp3",
       "description": "على طول الرصيف ديال ليمين التوقف",
       "answer": [
@@ -217,9 +217,9 @@
     },
     {
       "id": 10,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_10.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_10.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_10.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_10.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_10.mp3",
       "description": "وقع لي عطب فالطريق السيار",
       "answer": [
@@ -246,9 +246,9 @@
     },
     {
       "id": 11,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_11.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_11.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_11.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_11.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_11.mp3",
       "description": "لنقل و انزال المسافرين",
       "answer": [
@@ -275,9 +275,9 @@
     },
     {
       "id": 12,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_12.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_12.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_12.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_12.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_12.mp3",
       "description": "من الواجب نركب هاذ الطفل فالمقاعد الخلفية",
       "answer": [
@@ -295,9 +295,9 @@
     },
     {
       "id": 13,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_13.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_13.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_13.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_13.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_13.mp3",
       "description": "فطريق سيار ناشفة وبهاذ السرعة، إلا اضطريت نوقف، غادي نحتاج تقريبا لمسافة",
       "answer": [
@@ -316,9 +316,9 @@
     },
     {
       "id": 14,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_14.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_14.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_14.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_14.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_14.mp3",
       "description": "ملي تكون الطريق فيها الماء، المسافة اللي كنحتاجها باش نوقف غتكون",
       "answer": [
@@ -337,9 +337,9 @@
     },
     {
       "id": 15,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_15.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_15.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_15.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_15.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_15.mp3",
       "description": "فطريق ناشفة و بهاد السرعة، إلا اضطررت نوقف غادي نحتاج تقريبا لمسافة",
       "answer": [
@@ -358,9 +358,9 @@
     },
     {
       "id": 16,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_16.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_16.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_16.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_16.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_16.mp3",
       "description": "بسرعة 80 كلم فالساعة، غتقطع سيارتي خلال الفترة الزمنية لرد الفعل، مسافة كتقدر بحوالي",
       "answer": [
@@ -380,9 +380,9 @@
     },
     {
       "id": 17,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_17.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_17.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_17.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_17.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_17.mp3",
       "description": "كنسوق بسرعة 50 كلم فالساعة، مسافة الامان كافية",
       "answer": [
@@ -400,9 +400,9 @@
     },
     {
       "id": 18,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_18.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_18.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_18.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_18.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_18.mp3",
       "description": "فطريق ناشفة و بهاد السرعة، إلا اضطريت نوقف غادي نحتاج تقريبا لمسافة",
       "answer": [
@@ -421,9 +421,9 @@
     },
     {
       "id": 19,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_19.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_19.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_19.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_19.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_19.mp3",
       "description": "فحالة حصول عطب مفاجئ للحصار الرئيسي",
       "answer": [
@@ -443,9 +443,9 @@
     },
     {
       "id": 20,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_20.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_20.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_20.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_20.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_20.mp3",
       "description": "كنسوق بسرعة 70 كلم فالساعة، خليت مسافة امان كافية",
       "answer": [
@@ -463,9 +463,9 @@
     },
     {
       "id": 21,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_21.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_21.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_21.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_21.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_21.mp3",
       "description": "بسرعة 60 كلم فالساعة، غنقطع خلال الفترة الزمنية لرد الفعل، مسافة كتقدر تقريبا ب",
       "answer": [
@@ -484,9 +484,9 @@
     },
     {
       "id": 22,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_22.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_22.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_22.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_22.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_22.mp3",
       "description": "كنسوق بسرعة 80 كلم فالساعة. مسافة الامان كافية",
       "answer": [
@@ -504,9 +504,9 @@
     },
     {
       "id": 23,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_23.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_23.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_23.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_23.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_23.mp3",
       "description": "كنسوق بسرعة 60 كلم فالساعة. مسافة الامان كافية",
       "answer": [
@@ -524,9 +524,9 @@
     },
     {
       "id": 24,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_24.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_24.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_24.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_24.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_24.mp3",
       "description": "باش نمشي بسرعة منخفضة فهاد المنحدر",
       "answer": [
@@ -545,9 +545,9 @@
     },
     {
       "id": 25,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_25.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_25.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_25.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_25.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_25.mp3",
       "description": "أثناء الحصر الاستعجالي، تحبسات العجلات ديال سيارتي",
       "answer": [
@@ -565,9 +565,9 @@
     },
     {
       "id": 26,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_26.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_26.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_26.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_26.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_26.mp3",
       "description": "الى زلقات مؤخرة سيارتي بهاد الشكل",
       "answer": [
@@ -594,9 +594,9 @@
     },
     {
       "id": 27,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_27.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_27.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_27.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_27.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_27.mp3",
       "description": "يمكن للاشياء المحمولة فوق السيارة تجاوز",
       "answer": [
@@ -615,9 +615,9 @@
     },
     {
       "id": 28,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_28.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_28.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_28.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_28.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_28.mp3",
       "description": "اثناء السير العادي، من الواجب علي نوضع الرجل ليسرية كما هو مبين ف",
       "answer": [
@@ -635,9 +635,9 @@
     },
     {
       "id": 29,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_29.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_29.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_29.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_29.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_29.mp3",
       "description": "مسموح بالسير فهاد الوضعية",
       "answer": [
@@ -656,9 +656,9 @@
     },
     {
       "id": 30,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_30.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_30.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_30.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_30.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_30.mp3",
       "description": "فطريق ناشفة، وبهاد السرعة، إلا اضطريت نوقف غادي، نحتاج تقريبا لمسافة",
       "answer": [
@@ -677,9 +677,9 @@
     },
     {
       "id": 31,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_31.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_31.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_31.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_31.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_31.mp3",
       "description": "فطريق ناشفة، وبهاد السرعة، إلا اضطريت نوقف غادي، نحتاج تقريبا لمسافة",
       "answer": [
@@ -698,9 +698,9 @@
     },
     {
       "id": 32,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_32.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_32.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_32.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_32.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_32.mp3",
       "description": "كنسوق بسرعة 80 كلم فالساعة. مسافة الامان كافية",
       "answer": [
@@ -718,9 +718,9 @@
     },
     {
       "id": 33,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_33.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_33.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_33.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_33.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_33.mp3",
       "description": "فطريق ناشفة و بهاذ السرعة، إلا اضطريت نوقف غادي نحتاج تقريبا لمسافة",
       "answer": [
@@ -739,9 +739,9 @@
     },
     {
       "id": 34,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_34.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_34.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_34.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_34.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_34.mp3",
       "description": "فالمنعرج، خاص اليدين ديالي فوق المقود يكونوا فالوضعية اللي كتبينها",
       "answer": [
@@ -759,9 +759,9 @@
     },
     {
       "id": 35,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_35.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_35.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_35.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_35.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_35.mp3",
       "description": "بسرعة 40 كلم فالساعة، غنقطع خلال الفترة الزمنية لرد الفعل، مسافة كتقدر تقريبا ب",
       "answer": [
@@ -780,9 +780,9 @@
     },
     {
       "id": 36,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_36.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_36.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_36.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_36.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_36.mp3",
       "description": "جريت الحصار ديال اليد و خدمت الجهاز المضاد للسرقة، يمكن لي نغادر السيارة ديالي فالحين",
       "answer": [
@@ -800,9 +800,9 @@
     },
     {
       "id": 37,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_37.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_37.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_37.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_37.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_37.mp3",
       "description": "عند وجود الرملة فالطريق، مسافة الحصر كتكون",
       "answer": [
@@ -821,9 +821,9 @@
     },
     {
       "id": 38,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_38.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_38.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_38.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_38.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_38.mp3",
       "description": "كنسوق بسرعة 50 كلم فالساعة، مسافة الامان كافية",
       "answer": [
@@ -841,9 +841,9 @@
     },
     {
       "id": 39,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_39.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_39.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_39.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_39.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_39.mp3",
       "description": "كنسوق بسرعة 40 كلم في الساعة",
       "answer": [
@@ -863,9 +863,9 @@
     },
     {
       "id": 40,
-      "image": "https://assets.conduire.ma/quizzes/quiz_75/quiz_75_40.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_75_40.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_75/quiz_s_75_40.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_75/quiz_s_75_40.mp3",
       "mp3": "files/audio/quiz_75/quiz_s_75_40.mp3",
       "description": "قدام عائق غير متوقع، الفترة الزمنية لرد الفعل كتقدر تقريبا ب",
       "answer": [

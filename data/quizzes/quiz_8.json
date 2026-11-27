@@ -2,14 +2,14 @@
   "id": 8,
   "title": "Quiz 8",
   "questionCount": 40,
-  "previewImage": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_1.jpg",
+  "previewImage": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_1.jpg",
   "source": "siya9a_maroc",
   "questions": [
     {
       "id": 1,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_1.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_1.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_1.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_1.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_1.mp3",
       "description": "هاذ العلامة كتعلن على",
       "answer": [
@@ -28,9 +28,9 @@
     },
     {
       "id": 2,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_2.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_2.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_2.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_2.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_2.mp3",
       "description": "باش نغير الاتجاه لليمين، من الواجب عليا نسمح للسيارة الصفرا تدوز",
       "answer": [
@@ -48,9 +48,9 @@
     },
     {
       "id": 3,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_3.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_3.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_3.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_3.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_3.mp3",
       "description": "فالسير العادي، انا موجود فالمكان المناسب من الطريق",
       "answer": [
@@ -68,9 +68,9 @@
     },
     {
       "id": 4,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_4.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_4.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_4.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_4.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_4.mp3",
       "description": "هاد الموقف ممنوع على العربات اللي كتنقل السلعة",
       "answer": [
@@ -88,9 +88,9 @@
     },
     {
       "id": 5,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_5.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_5.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_5.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_5.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_5.mp3",
       "description": "",
       "answer": [
@@ -108,9 +108,9 @@
     },
     {
       "id": 6,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_6.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_6.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_6.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_6.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_6.mp3",
       "description": "هاد العلامة كتعلن على انتهاء منع استعمال المنبه الصوتي",
       "answer": [
@@ -128,9 +128,9 @@
     },
     {
       "id": 7,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_7.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_7.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_7.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_7.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_7.mp3",
       "description": "قبل ما نتجاوز، ننبه مول هاذ الدراجة",
       "answer": [
@@ -148,9 +148,9 @@
     },
     {
       "id": 8,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_8.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_8.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_8.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_8.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_8.mp3",
       "description": "",
       "answer": [
@@ -168,9 +168,9 @@
     },
     {
       "id": 9,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_9.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_9.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_9.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_9.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_9.mp3",
       "description": "بهاد السرعة، إلا اضطريت باش نوقف، غادي نحتاج لمسافة",
       "answer": [
@@ -189,9 +189,9 @@
     },
     {
       "id": 10,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_10.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_10.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_10.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_10.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_10.mp3",
       "description": "فالسير العادي، انا موجود فالممر المناسب للسير",
       "answer": [
@@ -209,9 +209,9 @@
     },
     {
       "id": 11,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_11.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_11.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_11.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_11.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_11.mp3",
       "description": "من الواجب نغير مساحات الزجاج بمجرد ماتبدا تخلي عليه آثارها",
       "answer": [
@@ -229,9 +229,9 @@
     },
     {
       "id": 12,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_12.jpg",
-      "image_1": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_12_1.jpg",
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_12.mp3",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_12.jpg",
+      "image_1": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_12_1.jpg",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_12.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_12.mp3",
       "description": "باش نتابع السير للقدام، ندوز",
       "answer": [
@@ -249,9 +249,9 @@
     },
     {
       "id": 13,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_13.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_13.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_13.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_13.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_13.mp3",
       "description": "يمكن للسائق ينعس إلا خذا بعض الأنواع ديال الأدوية",
       "answer": [
@@ -269,9 +269,9 @@
     },
     {
       "id": 14,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_14.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_14.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_14.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_14.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_14.mp3",
       "description": "يمكن ليا التوقف على ليسر فجنب الرصيف",
       "answer": [
@@ -289,9 +289,9 @@
     },
     {
       "id": 15,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_15.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_15.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_15.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_15.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_15.mp3",
       "description": "من الواجب عليا نوقف",
       "answer": [
@@ -309,9 +309,9 @@
     },
     {
       "id": 16,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_16.jpg",
-      "image_1": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_16_1.jpg",
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_16.mp3",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_16.jpg",
+      "image_1": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_16_1.jpg",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_16.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_16.mp3",
       "description": "يمكن ليا نستعمل المنبه الصوتي",
       "answer": [
@@ -329,9 +329,9 @@
     },
     {
       "id": 17,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_17.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_17.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_17.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_17.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_17.mp3",
       "description": "الخط المرسوم على ليسر ديالي يمكن ليا نتخطاه",
       "answer": [
@@ -349,9 +349,9 @@
     },
     {
       "id": 18,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_18.jpg",
-      "image_1": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_18_1.jpg",
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_18.mp3",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_18.jpg",
+      "image_1": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_18_1.jpg",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_18.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_18.mp3",
       "description": "",
       "answer": [
@@ -369,9 +369,9 @@
     },
     {
       "id": 19,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_19.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_19.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_19.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_19.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_19.mp3",
       "description": "إلا فسدت دواسة الفرامل، من الواجب عليا",
       "answer": [
@@ -391,9 +391,9 @@
     },
     {
       "id": 20,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_20.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_20.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_20.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_20.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_20.mp3",
       "description": "غير تبدا العلامات الاولى دييال لعيا كتظهر",
       "answer": [
@@ -412,9 +412,9 @@
     },
     {
       "id": 21,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_21.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_21.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_21.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_21.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_21.mp3",
       "description": "هاد العلامة كتشير ل",
       "answer": [
@@ -432,9 +432,9 @@
     },
     {
       "id": 22,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_22.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_22.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_22.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_22.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_22.mp3",
       "description": "",
       "answer": [
@@ -452,9 +452,9 @@
     },
     {
       "id": 23,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_23.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_23.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_23.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_23.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_23.mp3",
       "description": "",
       "answer": [
@@ -481,9 +481,9 @@
     },
     {
       "id": 24,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_24.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_24.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_24.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_24.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_24.mp3",
       "description": "باش ندور على ليمين",
       "answer": [
@@ -501,9 +501,9 @@
     },
     {
       "id": 25,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_25.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_25.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_25.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_25.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_25.mp3",
       "description": "كنسوق بسرعة 40 كلم في الساعة، أنا بعيد بالقدر الكافي على هاذ العربة",
       "answer": [
@@ -521,9 +521,9 @@
     },
     {
       "id": 26,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_26.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_26.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_26.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_26.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_26.mp3",
       "description": "نتجاوز هاذ العربة",
       "answer": [
@@ -541,9 +541,9 @@
     },
     {
       "id": 27,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_27.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_27.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_27.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_27.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_27.mp3",
       "description": "الخط المرسوم على ليسر ديالي يمكن ليا نتخطاه",
       "answer": [
@@ -561,9 +561,9 @@
     },
     {
       "id": 28,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_28.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_28.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_28.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_28.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_28.mp3",
       "description": "فوقت الشتا، كتصبح المسافة اللازمة للوقوف",
       "answer": [
@@ -582,9 +582,9 @@
     },
     {
       "id": 29,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_29.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_29.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_29.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_29.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_29.mp3",
       "description": "يمكن ليا التوقف",
       "answer": [
@@ -611,9 +611,9 @@
     },
     {
       "id": 30,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_30.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_30.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_30.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_30.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_30.mp3",
       "description": "نستعد باش نسمح للي جايين من ليسر يدوزو",
       "answer": [
@@ -631,9 +631,9 @@
     },
     {
       "id": 31,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_31.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_31.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_31.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_31.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_31.mp3",
       "description": "",
       "answer": [
@@ -652,9 +652,9 @@
     },
     {
       "id": 32,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_32.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_32.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_32.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_32.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_32.mp3",
       "description": "المنعرج الاول من هاذ المنعرجات غادي يدور",
       "answer": [
@@ -672,9 +672,9 @@
     },
     {
       "id": 33,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_33.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_33.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_33.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_33.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_33.mp3",
       "description": "على الطريق السيار، غادى يمكن ليا من بعد هاذ العلامة، نسوق بسرعة",
       "answer": [
@@ -693,9 +693,9 @@
     },
     {
       "id": 34,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_34.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_34.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_34.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_34.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_34.mp3",
       "description": "فهاد الظروف، يمكن ليا نسوق بضواء",
       "answer": [
@@ -714,9 +714,9 @@
     },
     {
       "id": 35,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_35.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_35.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_35.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_35.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_35.mp3",
       "description": "الحمولة ديال السيارة يمكن ليها تفوت",
       "answer": [
@@ -735,9 +735,9 @@
     },
     {
       "id": 36,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_36.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_36.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_36.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_36.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_36.mp3",
       "description": "",
       "answer": [
@@ -755,9 +755,9 @@
     },
     {
       "id": 37,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_37.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_37.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_37.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_37.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_37.mp3",
       "description": "",
       "answer": [
@@ -775,9 +775,9 @@
     },
     {
       "id": 38,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_38.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_38.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_38.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_38.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_38.mp3",
       "description": "يمكن ليا نسوق بحمولة كتعدى القدر المسموح به",
       "answer": [
@@ -796,9 +796,9 @@
     },
     {
       "id": 39,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_39.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_39.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_39.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_39.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_39.mp3",
       "description": "من الواجب عليا ننقص من السرعة ديالي",
       "answer": [
@@ -816,9 +816,9 @@
     },
     {
       "id": 40,
-      "image": "https://assets.conduire.ma/quizzes/quiz_8/quiz_8_40.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_8_40.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_8/quiz_s_8_40.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_8/quiz_s_8_40.mp3",
       "mp3": "files/audio/quiz_8/quiz_s_8_40.mp3",
       "description": "هاد العلامة كتعلن على وجود",
       "answer": [

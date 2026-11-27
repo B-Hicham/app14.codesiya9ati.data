@@ -2,14 +2,14 @@
   "id": 81,
   "title": "Quiz 81",
   "questionCount": 40,
-  "previewImage": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_1.jpg",
+  "previewImage": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_1.jpg",
   "source": "siya9ati_v2",
   "questions": [
     {
       "id": 1,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_1.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_1.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_1.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_1.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_1.mp3",
       "description": "العلامات اللي مرسومة على الارض كتسمح بالتجاوز",
       "answer": [
@@ -35,9 +35,9 @@
     },
     {
       "id": 2,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_2.gif",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_2.gif",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_2.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_2.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_2.mp3",
       "description": "يمكن لي نتجاوز هاذ العربة",
       "answer": [
@@ -55,9 +55,9 @@
     },
     {
       "id": 3,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_3.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_3.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_3.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_3.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_3.mp3",
       "description": "",
       "answer": [
@@ -76,9 +76,9 @@
     },
     {
       "id": 4,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_4.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_4.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_4.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_4.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_4.mp3",
       "description": "",
       "answer": [
@@ -96,9 +96,9 @@
     },
     {
       "id": 5,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_5.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_5.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_5.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_5.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_5.mp3",
       "description": "يمكن لي نعلم بلي غنقوم بالتجاوز باستعمال إشارة ضوئية",
       "answer": [
@@ -116,9 +116,9 @@
     },
     {
       "id": 6,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_6.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_6.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_6.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_6.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_6.mp3",
       "description": "فهاد المنعرج، يمكن نتجاوز هاذ الشاحنة",
       "answer": [
@@ -136,9 +136,9 @@
     },
     {
       "id": 7,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_7.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_7.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_7.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_7.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_7.mp3",
       "description": "قبل التجاوز، يمكن لي ننبه",
       "answer": [
@@ -165,9 +165,9 @@
     },
     {
       "id": 8,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_8.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_8.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_8.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_8.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_8.mp3",
       "description": "نتجاوز",
       "answer": [
@@ -188,9 +188,9 @@
     },
     {
       "id": 9,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_9.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_9.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_9.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_9.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_9.mp3",
       "description": "",
       "answer": [
@@ -217,9 +217,9 @@
     },
     {
       "id": 10,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_10.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_10.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_10.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_10.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_10.mp3",
       "description": "نتجاوز هاذ الشاحنة",
       "answer": [
@@ -237,9 +237,9 @@
     },
     {
       "id": 11,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_11.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_11.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_11.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_11.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_11.mp3",
       "description": "هاد العلامة كتعلم على",
       "answer": [
@@ -258,9 +258,9 @@
     },
     {
       "id": 12,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_12.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_12.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_12.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_12.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_12.mp3",
       "description": "السهم المرسوم على الأرض، كيعلم بأنه واجب نغير الاتجاه على ليمن فملتقى الطرق المقبل",
       "answer": [
@@ -278,9 +278,9 @@
     },
     {
       "id": 13,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_13.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_13.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_13.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_13.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_13.mp3",
       "description": "هاد العلامة كتعلم بوجود",
       "answer": [
@@ -300,9 +300,9 @@
     },
     {
       "id": 14,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_14.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_14.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_14.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_14.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_14.mp3",
       "description": "",
       "answer": [
@@ -329,9 +329,9 @@
     },
     {
       "id": 15,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_15.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_15.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_15.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_15.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_15.mp3",
       "description": "مسموح نتجاوز العدد الاقصى ديال الركاب المشار ليه فالشهادة التامين",
       "answer": [
@@ -350,9 +350,9 @@
     },
     {
       "id": 16,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_16.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_16.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_16.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_16.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_16.mp3",
       "description": "على بعد 150 متر، يمكن لي نوجد",
       "answer": [
@@ -379,9 +379,9 @@
     },
     {
       "id": 17,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_17.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_17.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_17.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_17.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_17.mp3",
       "description": "قارعة الطريق ستضيق",
       "answer": [
@@ -400,9 +400,9 @@
     },
     {
       "id": 18,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_18.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_18.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_18.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_18.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_18.mp3",
       "description": "الطريق الموجودة على ليمن ديالي، ممنوعة على العربات المجرورة بالحيوانات",
       "answer": [
@@ -420,9 +420,9 @@
     },
     {
       "id": 19,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_19.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_19.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_19.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_19.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_19.mp3",
       "description": "باش نمشي لسيدي علال التازي",
       "answer": [
@@ -449,9 +449,9 @@
     },
     {
       "id": 20,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_20.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_20.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_20.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_20.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_20.mp3",
       "description": "هاد العلامة كتمنعني ندور على ليسر",
       "answer": [
@@ -469,9 +469,9 @@
     },
     {
       "id": 21,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_21.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_21.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_21.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_21.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_21.mp3",
       "description": "خطر مرور الحيوانات كيبدا",
       "answer": [
@@ -489,9 +489,9 @@
     },
     {
       "id": 22,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_22.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_22.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_22.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_22.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_22.mp3",
       "description": "هاد العلامة كتعلم على",
       "answer": [
@@ -509,9 +509,9 @@
     },
     {
       "id": 23,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_23.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_23.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_23.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_23.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_23.mp3",
       "description": "هاد العلامة كتعلم على",
       "answer": [
@@ -530,9 +530,9 @@
     },
     {
       "id": 24,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_24.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_24.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_24.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_24.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_24.mp3",
       "description": "هاد العلامة",
       "answer": [
@@ -550,9 +550,9 @@
     },
     {
       "id": 25,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_25.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_25.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_25.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_25.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_25.mp3",
       "description": "التشوير الطرقي كيعلم على وجود عدة منعرجات على طول 100 متر",
       "answer": [
@@ -570,9 +570,9 @@
     },
     {
       "id": 26,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_26.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_26.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_26.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_26.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_26.mp3",
       "description": "من بعد هاذ العلامة يمكن لي نسوق بسرعة",
       "answer": [
@@ -591,9 +591,9 @@
     },
     {
       "id": 27,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_27.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_27.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_27.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_27.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_27.mp3",
       "description": "هاد العلامة كتعلم على",
       "answer": [
@@ -611,9 +611,9 @@
     },
     {
       "id": 28,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_28.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_28.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_28.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_28.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_28.mp3",
       "description": "هاد العلامة كتمنع التجاوز",
       "answer": [
@@ -631,9 +631,9 @@
     },
     {
       "id": 29,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_29.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_29.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_29.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_29.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_29.mp3",
       "description": "هاد العلامة كتعلم على",
       "answer": [
@@ -652,9 +652,9 @@
     },
     {
       "id": 30,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_30.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_30.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_30.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_30.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_30.mp3",
       "description": "هاد العلامة كتعلم بوجود",
       "answer": [
@@ -674,9 +674,9 @@
     },
     {
       "id": 31,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_31.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_31.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_31.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_31.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_31.mp3",
       "description": "هاد العلامة كتعلم على منعرج",
       "answer": [
@@ -696,9 +696,9 @@
     },
     {
       "id": 32,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_32.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_32.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_32.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_32.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_32.mp3",
       "description": "على بعد 500 متر، ساكون مجبرا على تغيير الاتجاه إلى اليسار",
       "answer": [
@@ -716,9 +716,9 @@
     },
     {
       "id": 33,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_33.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_33.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_33.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_33.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_33.mp3",
       "description": "غادي ندخل لتجمع سكني",
       "answer": [
@@ -736,9 +736,9 @@
     },
     {
       "id": 34,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_34.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_34.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_34.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_34.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_34.mp3",
       "description": "السرعة ديالي غتحدد في 60 كلم في الساعة",
       "answer": [
@@ -756,9 +756,9 @@
     },
     {
       "id": 35,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_35.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_35.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_35.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_35.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_35.mp3",
       "description": "كنسير فطريق سيار",
       "answer": [
@@ -776,9 +776,9 @@
     },
     {
       "id": 36,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_36.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_36.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_36.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_36.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_36.mp3",
       "description": "هاد العلامة كتعلم على انه واجب",
       "answer": [
@@ -796,9 +796,9 @@
     },
     {
       "id": 37,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_37.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_37.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_37.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_37.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_37.mp3",
       "description": "هاد العلامة كتعلم على",
       "answer": [
@@ -817,9 +817,9 @@
     },
     {
       "id": 38,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_38.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_38.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_38.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_38.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_38.mp3",
       "description": "هاد العلامة كتعلم بنهاية منع استعمال المنبه الصوتي",
       "answer": [
@@ -837,9 +837,9 @@
     },
     {
       "id": 39,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_39.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_39.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_39.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_39.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_39.mp3",
       "description": "هاد العلامة كتعلم على اني غادي ندخل لتجمع سكني",
       "answer": [
@@ -857,9 +857,9 @@
     },
     {
       "id": 40,
-      "image": "https://assets.conduire.ma/quizzes/quiz_81/quiz_81_40.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_81_40.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_81/quiz_s_81_40.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_81/quiz_s_81_40.mp3",
       "mp3": "files/audio/quiz_81/quiz_s_81_40.mp3",
       "description": "عند مركز الجمارك",
       "answer": [

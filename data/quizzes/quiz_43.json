@@ -2,14 +2,14 @@
   "id": 43,
   "title": "Quiz 43",
   "questionCount": 40,
-  "previewImage": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_1.jpg",
+  "previewImage": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_1.jpg",
   "source": "siya9ati_v2",
   "questions": [
     {
       "id": 1,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_1.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_1.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_1.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_1.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_1.mp3",
       "description": "هاذ اللافتة كتشير إلى",
       "answer": [
@@ -27,9 +27,9 @@
     },
     {
       "id": 2,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_2.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_2.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_2.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_2.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_2.mp3",
       "description": "يمكن لي نغير الاتجاه لليمين",
       "answer": [
@@ -47,9 +47,9 @@
     },
     {
       "id": 3,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_3.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_3.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_3.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_3.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_3.mp3",
       "description": "هاد اللافتة كتنبه لمدخل الطريق السيار",
       "answer": [
@@ -67,9 +67,9 @@
     },
     {
       "id": 4,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_4.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_4.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_4.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_4.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_4.mp3",
       "description": "المنعرج اللي جاي غادي يدور",
       "answer": [
@@ -87,9 +87,9 @@
     },
     {
       "id": 5,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_5.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_5.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_5.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_5.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_5.mp3",
       "description": "هاد اللافتة كتعلم على",
       "answer": [
@@ -107,9 +107,9 @@
     },
     {
       "id": 6,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_6.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_6.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_6.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_6.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_6.mp3",
       "description": "ممنوع المرور على العربات اللي لعلو ديالها اكثر من 3,1 متر",
       "answer": [
@@ -127,9 +127,9 @@
     },
     {
       "id": 7,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_7.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_7.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_7.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_7.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_7.mp3",
       "description": "باش نتبع هاذ العربة يمكن لي نخلي بيني و بينها",
       "answer": [
@@ -149,9 +149,9 @@
     },
     {
       "id": 8,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_8.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_8.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_8.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_8.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_8.mp3",
       "description": "من بعد هاذ اللافتة يمكن لي نسوق بسرعة",
       "answer": [
@@ -171,9 +171,9 @@
     },
     {
       "id": 9,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_9.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_9.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_9.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_9.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_9.mp3",
       "description": "من بعد هاذ اللافتة، يمكن لي نسوق ب 80 كلم فالساعة",
       "answer": [
@@ -191,9 +191,9 @@
     },
     {
       "id": 10,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_10.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_10.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_10.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_10.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_10.mp3",
       "description": "",
       "answer": [
@@ -211,9 +211,9 @@
     },
     {
       "id": 11,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_11.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_11.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_11.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_11.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_11.mp3",
       "description": "باش ندوز على ليسر، ندوز قبل السيارة الكحلا",
       "answer": [
@@ -231,9 +231,9 @@
     },
     {
       "id": 12,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_12.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_12.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_12.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_12.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_12.mp3",
       "description": "",
       "answer": [
@@ -251,9 +251,9 @@
     },
     {
       "id": 13,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_13.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_13.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_13.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_13.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_13.mp3",
       "description": "ندوز قبل السيارة الحمرا",
       "answer": [
@@ -271,9 +271,9 @@
     },
     {
       "id": 14,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_14.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_14.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_14.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_14.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_14.mp3",
       "description": "نسمح بالمرور للسيارة الزرقا",
       "answer": [
@@ -291,9 +291,9 @@
     },
     {
       "id": 15,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_15.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_15.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_15.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_15.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_15.mp3",
       "description": "واجب علي نسمح للعربة اللي جاية من ليمين بالمرور",
       "answer": [
@@ -311,9 +311,9 @@
     },
     {
       "id": 16,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_16.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_16.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_16.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_16.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_16.mp3",
       "description": "",
       "answer": [
@@ -331,9 +331,9 @@
     },
     {
       "id": 17,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_17.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_17.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_17.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_17.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_17.mp3",
       "description": "",
       "answer": [
@@ -351,9 +351,9 @@
     },
     {
       "id": 18,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_18.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_18.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_18.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_18.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_18.mp3",
       "description": "أنا غادي ب 40 كلم فالساعة، واجب علي ننقص من السرعة",
       "answer": [
@@ -371,9 +371,9 @@
     },
     {
       "id": 19,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_19.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_19.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_19.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_19.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_19.mp3",
       "description": "كنتنقل ب 60 كلم في الساعة",
       "answer": [
@@ -391,9 +391,9 @@
     },
     {
       "id": 20,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_20.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_20.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_20.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_20.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_20.mp3",
       "description": "أنا غادي ب 100 كلم فالساعة، واجب علي ننقص من السرعة",
       "answer": [
@@ -411,9 +411,9 @@
     },
     {
       "id": 21,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_21.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_21.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_21.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_21.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_21.mp3",
       "description": "فالسير العادي، انا غادي فالمكان المناسب من الطريق",
       "answer": [
@@ -431,9 +431,9 @@
     },
     {
       "id": 22,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_22.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_22.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_22.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_22.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_22.mp3",
       "description": "انا فالمكان المناسب باش",
       "answer": [
@@ -460,9 +460,9 @@
     },
     {
       "id": 23,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_23.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_23.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_23.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_23.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_23.mp3",
       "description": "غلطت فالاتجاه، يمكن ليا من بعد ما نرد البال، نقطع الشريط الارضي اللي وسط الطريق باش ندير نصف دورة",
       "answer": [
@@ -480,9 +480,9 @@
     },
     {
       "id": 24,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_24.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_24.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_24.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_24.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_24.mp3",
       "description": "أنا غادي ب 40 كلم فالساعة، واش",
       "answer": [
@@ -502,9 +502,9 @@
     },
     {
       "id": 25,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_25.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_25.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_25.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_25.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_25.mp3",
       "description": "نتجاوز",
       "answer": [
@@ -522,9 +522,9 @@
     },
     {
       "id": 26,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_26.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_26.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_26.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_26.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_26.mp3",
       "description": "واش نتجاوز؟",
       "answer": [
@@ -542,9 +542,9 @@
     },
     {
       "id": 27,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_27.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_27.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_27.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_27.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_27.mp3",
       "description": "",
       "answer": [
@@ -562,9 +562,9 @@
     },
     {
       "id": 28,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_28.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_28.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_28.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_28.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_28.mp3",
       "description": "يمكن لي التوقف القار بين هاذ زوج سيارات",
       "answer": [
@@ -582,9 +582,9 @@
     },
     {
       "id": 29,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_29.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_29.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_29.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_29.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_29.mp3",
       "description": "",
       "answer": [
@@ -611,9 +611,9 @@
     },
     {
       "id": 30,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_30.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_30.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_30.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_30.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_30.mp3",
       "description": "من الواجب مراقبة نظافة الاضواء الخلفية باستمرار",
       "answer": [
@@ -631,9 +631,9 @@
     },
     {
       "id": 31,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_31.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_31.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_31.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_31.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_31.mp3",
       "description": "واجب على السائق يراقب ديما",
       "answer": [
@@ -660,9 +660,9 @@
     },
     {
       "id": 32,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_32.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_32.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_32.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_32.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_32.mp3",
       "description": "صيانة العربة باستمرار عند التقني المتخصص كتحد من الاخطار اللي كتسبب فالحوادث",
       "answer": [
@@ -680,9 +680,9 @@
     },
     {
       "id": 33,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_33.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_33.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_33.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_33.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_33.mp3",
       "description": "حزام السلامة كيمنع الركاب من الاندفاع خارج السيارة إلا وقع اصطدام",
       "answer": [
@@ -700,9 +700,9 @@
     },
     {
       "id": 34,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_34.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_34.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_34.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_34.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_34.mp3",
       "description": "",
       "answer": [
@@ -720,9 +720,9 @@
     },
     {
       "id": 35,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_35.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_35.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_35.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_35.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_35.mp3",
       "description": "كنسوق ب 90 كلم في الساعة، باش نتوقف إلا فاجأني شي خطر كيلمزني مسافة",
       "answer": [
@@ -741,9 +741,9 @@
     },
     {
       "id": 36,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_36.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_36.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_36.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_36.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_36.mp3",
       "description": "باش نعلم باني قربت",
       "answer": [
@@ -770,9 +770,9 @@
     },
     {
       "id": 37,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_37.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_37.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_37.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_37.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_37.mp3",
       "description": "",
       "answer": [
@@ -790,9 +790,9 @@
     },
     {
       "id": 38,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_38.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_38.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_38.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_38.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_38.mp3",
       "description": "أنا غادي ب 90 كلم فالساعة، واش هاذ مسافة الأمان كافية",
       "answer": [
@@ -810,9 +810,9 @@
     },
     {
       "id": 39,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_39.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_39.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_39.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_39.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_39.mp3",
       "description": "باش ننقص من سرعة العربة ديالي فهاد الهبطة، واجب علي",
       "answer": [
@@ -831,9 +831,9 @@
     },
     {
       "id": 40,
-      "image": "https://assets.conduire.ma/quizzes/quiz_43/quiz_43_40.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_43_40.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_43/quiz_s_43_40.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_43/quiz_s_43_40.mp3",
       "mp3": "files/audio/quiz_43/quiz_s_43_40.mp3",
       "description": "بعض الادوية يمكن ليها تجيب النعاس للسائق",
       "answer": [

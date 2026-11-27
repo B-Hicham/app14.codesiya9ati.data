@@ -2,14 +2,14 @@
   "id": 90,
   "title": "Quiz 90",
   "questionCount": 40,
-  "previewImage": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_1.jpg",
+  "previewImage": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_1.jpg",
   "source": "siya9ati_v2",
   "questions": [
     {
       "id": 1,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_1.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_1.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_1.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_1.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_1.mp3",
       "description": "",
       "answer": [
@@ -36,9 +36,9 @@
     },
     {
       "id": 2,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_2.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_2.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_2.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_2.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_2.mp3",
       "description": "جميع العربات كتوفر على 8 مقاعد",
       "answer": [
@@ -56,9 +56,9 @@
     },
     {
       "id": 3,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_3.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_3.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_3.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_3.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_3.mp3",
       "description": "اللوحة الالكترونية كتشير إلى",
       "answer": [
@@ -84,9 +84,9 @@
     },
     {
       "id": 4,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_4.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_4.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_4.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_4.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_4.mp3",
       "description": "يمكن نسوق دراجة نارية سعة محركها 125 سم مكعب برخصة السياقة من",
       "answer": [
@@ -113,9 +113,9 @@
     },
     {
       "id": 5,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_5.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_5.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_5.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_5.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_5.mp3",
       "description": "فهاد الحالة يمكن لي ندور على اليسار",
       "answer": [
@@ -133,9 +133,9 @@
     },
     {
       "id": 6,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_6.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_6.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_6.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_6.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_6.mp3",
       "description": "كتستغرق مدة اجتياز دورة في التربية على السلامة الطرقية",
       "answer": [
@@ -161,9 +161,9 @@
     },
     {
       "id": 7,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_7.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_7.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_7.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_7.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_7.mp3",
       "description": "جهاز تحديد الموقع (GPS) كيساعد في السياقة الاقتصادية",
       "answer": [
@@ -181,9 +181,9 @@
     },
     {
       "id": 8,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_8.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_8.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_8.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_8.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_8.mp3",
       "description": "العمر الافتراضي لممتص الصدمات هو",
       "answer": [
@@ -202,9 +202,9 @@
     },
     {
       "id": 9,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_9.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_9.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_9.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_9.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_9.mp3",
       "description": "اول منعرج غادي يكون على",
       "answer": [
@@ -222,9 +222,9 @@
     },
     {
       "id": 10,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_10.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_10.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_10.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_10.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_10.mp3",
       "description": "الخطر المعلن عليه غادي نوجدو على",
       "answer": [
@@ -250,9 +250,9 @@
     },
     {
       "id": 11,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_11.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_11.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_11.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_11.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_11.mp3",
       "description": "خطر انزلاق المركبة كيكون اكبر فحالة",
       "answer": [
@@ -274,9 +274,9 @@
     },
     {
       "id": 12,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_12.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_12.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_12.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_12.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_12.mp3",
       "description": "عدم احترام التوقف الاجباري المفروض بعلامة قف كيتعتبر",
       "answer": [
@@ -294,9 +294,9 @@
     },
     {
       "id": 13,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_13.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_13.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_13.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_13.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_13.mp3",
       "description": "أضواء الطريق كيضويو على مسافة مقتقلش على",
       "answer": [
@@ -315,9 +315,9 @@
     },
     {
       "id": 14,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_14.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_14.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_14.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_14.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_14.mp3",
       "description": "فهاد الحالة",
       "answer": [
@@ -335,9 +335,9 @@
     },
     {
       "id": 15,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_15.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_15.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_15.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_15.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_15.mp3",
       "description": "",
       "answer": [
@@ -364,9 +364,9 @@
     },
     {
       "id": 16,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_16.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_16.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_16.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_16.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_16.mp3",
       "description": "",
       "answer": [
@@ -393,9 +393,9 @@
     },
     {
       "id": 17,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_17.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_17.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_17.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_17.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_17.mp3",
       "description": "التشوير الطرقي كيعلم على",
       "answer": [
@@ -414,9 +414,9 @@
     },
     {
       "id": 18,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_18.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_18.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_18.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_18.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_18.mp3",
       "description": "التشوير الطرقي كيعلم على",
       "answer": [
@@ -435,9 +435,9 @@
     },
     {
       "id": 19,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_19.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_19.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_19.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_19.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_19.mp3",
       "description": "التشوير الطرقي كيعلم على انه",
       "answer": [
@@ -456,9 +456,9 @@
     },
     {
       "id": 20,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_20.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_20.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_20.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_20.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_20.mp3",
       "description": "يمكن لي نوقف لبعض الوقت نسول هاد الراجل على معلومة",
       "answer": [
@@ -476,9 +476,9 @@
     },
     {
       "id": 21,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_21.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_21.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_21.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_21.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_21.mp3",
       "description": "اقتربت من منعرج خطير",
       "answer": [
@@ -505,9 +505,9 @@
     },
     {
       "id": 22,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_22.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_22.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_22.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_22.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_22.mp3",
       "description": "كيتم اجراء فحص مستوى زيت المحرك في",
       "answer": [
@@ -527,9 +527,9 @@
     },
     {
       "id": 23,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_23.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_23.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_23.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_23.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_23.mp3",
       "description": "القوة النابذة كتدفع المركبة",
       "answer": [
@@ -547,9 +547,9 @@
     },
     {
       "id": 24,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_24.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_24.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_24.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_24.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_24.mp3",
       "description": "فحالة حادثة سير بين سيارة و دراجة نارية، الخطورة غادي تكون اكثر على",
       "answer": [
@@ -568,9 +568,9 @@
     },
     {
       "id": 25,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_25.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_25.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_25.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_25.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_25.mp3",
       "description": "كل سائق ترك المركبة او الحمولة ديالو على الطريق العام غادي يتعرض ل",
       "answer": [
@@ -590,9 +590,9 @@
     },
     {
       "id": 26,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_26.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_26.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_26.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_26.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_26.mp3",
       "description": "العمر الافتراضي لاقراص الفرامل هو",
       "answer": [
@@ -611,9 +611,9 @@
     },
     {
       "id": 27,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_27.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_27.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_27.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_27.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_27.mp3",
       "description": "أثناء زمن رد الفعل، السرعة كتبقى",
       "answer": [
@@ -631,9 +631,9 @@
     },
     {
       "id": 28,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_28.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_28.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_28.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_28.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_28.mp3",
       "description": "أنا فالمسلك المناسب باش نمشي لـ",
       "answer": [
@@ -660,9 +660,9 @@
     },
     {
       "id": 29,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_29.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_29.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_29.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_29.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_29.mp3",
       "description": "فحالة كانت حدة البصر في إحدى العينين أقل من 1/10، فمن الواجب تكون حدة البصر في العين الأخرى متقلش على",
       "answer": [
@@ -681,9 +681,9 @@
     },
     {
       "id": 30,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_30.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_30.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_30.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_30.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_30.mp3",
       "description": "عند اصطدام مركبة براجل بسرعة 50 كلم في الساعة، ففرصة نجاة الراجل كتبلغ تقريبا",
       "answer": [
@@ -702,9 +702,9 @@
     },
     {
       "id": 31,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_31.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_31.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_31.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_31.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_31.mp3",
       "description": "من الافضل يقوم الراكب اللي فالخلف بالخروج من السيارة",
       "answer": [
@@ -722,9 +722,9 @@
     },
     {
       "id": 32,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_32.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_32.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_32.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_32.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_32.mp3",
       "description": "علبة مبدل السرعة الاوتوماتيكي خاص بالاشخاص ذوي الاحتياجات الخاصة",
       "answer": [
@@ -742,9 +742,9 @@
     },
     {
       "id": 33,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_33.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_33.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_33.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_33.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_33.mp3",
       "description": "استعمال المكيف في السيارة كيزيد",
       "answer": [
@@ -771,9 +771,9 @@
     },
     {
       "id": 34,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_34.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_34.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_34.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_34.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_34.mp3",
       "description": "مثبت السرعة كيكون فعال اكثر للسياقة الاقتصادية",
       "answer": [
@@ -792,9 +792,9 @@
     },
     {
       "id": 35,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_35.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_35.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_35.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_35.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_35.mp3",
       "description": "من الواجب الوقوف لمراقبة ضغط عجلات السيارة",
       "answer": [
@@ -812,9 +812,9 @@
     },
     {
       "id": 36,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_36.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_36.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_36.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_36.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_36.mp3",
       "description": "العمر الافتراضي لصفائح الفرامل هو",
       "answer": [
@@ -833,9 +833,9 @@
     },
     {
       "id": 37,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_37.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_37.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_37.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_37.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_37.mp3",
       "description": "متابعة دورة للتربية على السلامة الطرقية، كتمكني من استرجاع",
       "answer": [
@@ -854,9 +854,9 @@
     },
     {
       "id": 38,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_38.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_38.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_38.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_38.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_38.mp3",
       "description": "لاضافة احد السوائل للسيارة، خاص يكون",
       "answer": [
@@ -877,9 +877,9 @@
     },
     {
       "id": 39,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_39.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_39.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_39.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_39.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_39.mp3",
       "description": "فهاد الطريق السيار، الوقوف والتوقف ممنوع",
       "answer": [
@@ -906,9 +906,9 @@
     },
     {
       "id": 40,
-      "image": "https://assets.conduire.ma/quizzes/quiz_90/quiz_90_40.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_90_40.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_90/quiz_s_90_40.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_90/quiz_s_90_40.mp3",
       "mp3": "files/audio/quiz_90/quiz_s_90_40.mp3",
       "description": "كنتوفر على رخصة سياقة بهاد التقييد، من الواجب نتوفر على",
       "answer": [

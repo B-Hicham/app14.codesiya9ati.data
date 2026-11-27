@@ -2,14 +2,14 @@
   "id": 78,
   "title": "Quiz 78",
   "questionCount": 40,
-  "previewImage": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_1.jpg",
+  "previewImage": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_1.jpg",
   "source": "siya9ati_v2",
   "questions": [
     {
       "id": 1,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_1.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_1.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_1.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_1.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_1.mp3",
       "description": "",
       "answer": [
@@ -27,9 +27,9 @@
     },
     {
       "id": 2,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_2.gif",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_2.gif",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_2.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_2.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_2.mp3",
       "description": "",
       "answer": [
@@ -47,9 +47,9 @@
     },
     {
       "id": 3,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_3.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_3.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_3.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_3.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_3.mp3",
       "description": "نعطي حق الاسبقية لهاذ السيارة",
       "answer": [
@@ -67,9 +67,9 @@
     },
     {
       "id": 4,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_4.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_4.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_4.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_4.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_4.mp3",
       "description": "عندي الحمى و كنشغل بكثرة الحالة اللي انا فيها يمكن تسبب لي ضعف فالتركيز",
       "answer": [
@@ -87,9 +87,9 @@
     },
     {
       "id": 5,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_5.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_5.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_5.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_5.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_5.mp3",
       "description": "",
       "answer": [
@@ -116,9 +116,9 @@
     },
     {
       "id": 6,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_6.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_6.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_6.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_6.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_6.mp3",
       "description": "التقابل غير ممكن",
       "answer": [
@@ -136,9 +136,9 @@
     },
     {
       "id": 7,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_7.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_7.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_7.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_7.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_7.mp3",
       "description": "نوقف باش نسمح لسيارة الحمرا تدوز",
       "answer": [
@@ -156,9 +156,9 @@
     },
     {
       "id": 8,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_8.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_8.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_8.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_8.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_8.mp3",
       "description": "واجب على هاذ السيارة تعطيني حق الاسبقية",
       "answer": [
@@ -176,9 +176,9 @@
     },
     {
       "id": 9,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_9.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_9.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_9.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_9.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_9.mp3",
       "description": "غادي نغير الاتجاه على ليمن",
       "answer": [
@@ -196,9 +196,9 @@
     },
     {
       "id": 10,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_10.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_10.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_10.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_10.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_10.mp3",
       "description": "باش نغير الاتجاه ليمن، واجب علي نعطي حق الاسبقية للسيارة الكحلا",
       "answer": [
@@ -216,9 +216,9 @@
     },
     {
       "id": 11,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_11.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_11.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_11.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_11.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_11.mp3",
       "description": "",
       "answer": [
@@ -236,9 +236,9 @@
     },
     {
       "id": 12,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_12.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_12.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_12.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_12.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_12.mp3",
       "description": "",
       "answer": [
@@ -260,9 +260,9 @@
     },
     {
       "id": 13,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_13.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_13.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_13.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_13.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_13.mp3",
       "description": "باش ندور على لليمن",
       "answer": [
@@ -289,9 +289,9 @@
     },
     {
       "id": 14,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_14.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_14.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_14.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_14.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_14.mp3",
       "description": "",
       "answer": [
@@ -309,9 +309,9 @@
     },
     {
       "id": 15,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_15.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_15.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_15.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_15.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_15.mp3",
       "description": "باش نغير الاتجاه على ليمن",
       "answer": [
@@ -329,9 +329,9 @@
     },
     {
       "id": 16,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_16.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_16.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_16.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_16.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_16.mp3",
       "description": "غادي نعطي حق الاسبقية",
       "answer": [
@@ -358,9 +358,9 @@
     },
     {
       "id": 17,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_17.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_17.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_17.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_17.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_17.mp3",
       "description": "واجب على السيارة الرمادية تعطيني حق الاسبقية",
       "answer": [
@@ -378,9 +378,9 @@
     },
     {
       "id": 18,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_18.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_18.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_18.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_18.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_18.mp3",
       "description": "",
       "answer": [
@@ -399,9 +399,9 @@
     },
     {
       "id": 19,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_19.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_19.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_19.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_19.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_19.mp3",
       "description": "نعطي حق الاسبقية للي جاي من جهة لیمن",
       "answer": [
@@ -419,9 +419,9 @@
     },
     {
       "id": 20,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_20.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_20.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_20.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_20.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_20.mp3",
       "description": "",
       "answer": [
@@ -440,9 +440,9 @@
     },
     {
       "id": 21,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_21.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_21.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_21.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_21.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_21.mp3",
       "description": "",
       "answer": [
@@ -461,9 +461,9 @@
     },
     {
       "id": 22,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_22.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_22.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_22.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_22.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_22.mp3",
       "description": "",
       "answer": [
@@ -481,9 +481,9 @@
     },
     {
       "id": 23,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_23.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_23.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_23.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_23.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_23.mp3",
       "description": "",
       "answer": [
@@ -503,9 +503,9 @@
     },
     {
       "id": 24,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_24.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_24.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_24.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_24.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_24.mp3",
       "description": "",
       "answer": [
@@ -523,9 +523,9 @@
     },
     {
       "id": 25,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_25.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_25.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_25.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_25.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_25.mp3",
       "description": "نوقف ونعطي حق الاسبقية للي جاي من ليمن",
       "answer": [
@@ -543,9 +543,9 @@
     },
     {
       "id": 26,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_26.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_26.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_26.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_26.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_26.mp3",
       "description": "نستعد باش نعطي حق الاسبقية للي جاي",
       "answer": [
@@ -563,9 +563,9 @@
     },
     {
       "id": 27,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_27.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_27.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_27.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_27.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_27.mp3",
       "description": "",
       "answer": [
@@ -583,9 +583,9 @@
     },
     {
       "id": 28,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_28.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_28.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_28.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_28.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_28.mp3",
       "description": "واجب على السيارة اللي جايا من ليسر تعطيني حق الاسبقية",
       "answer": [
@@ -603,9 +603,9 @@
     },
     {
       "id": 29,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_29.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_29.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_29.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_29.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_29.mp3",
       "description": "عند ملتقى الطرق اللي جاي، من الواجب",
       "answer": [
@@ -632,9 +632,9 @@
     },
     {
       "id": 30,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_30.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_30.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_30.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_30.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_30.mp3",
       "description": "باغي نغير الاتجاه على ليسر، ندوز قبل هاذ السيارة",
       "answer": [
@@ -652,9 +652,9 @@
     },
     {
       "id": 31,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_31.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_31.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_31.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_31.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_31.mp3",
       "description": "عند ملتقى الطرق، من الواجب علي",
       "answer": [
@@ -674,9 +674,9 @@
     },
     {
       "id": 32,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_32.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_32.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_32.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_32.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_32.mp3",
       "description": "بغيت نغير الاتجاه على ليسر، ندوز",
       "answer": [
@@ -694,9 +694,9 @@
     },
     {
       "id": 33,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_33.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_33.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_33.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_33.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_33.mp3",
       "description": "",
       "answer": [
@@ -714,9 +714,9 @@
     },
     {
       "id": 34,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_34.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_34.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_34.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_34.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_34.mp3",
       "description": "",
       "answer": [
@@ -734,9 +734,9 @@
     },
     {
       "id": 35,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_35.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_35.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_35.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_35.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_35.mp3",
       "description": "",
       "answer": [
@@ -763,9 +763,9 @@
     },
     {
       "id": 36,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_36.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_36.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_36.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_36.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_36.mp3",
       "description": "غادي يكون من الواجب علي",
       "answer": [
@@ -790,9 +790,9 @@
     },
     {
       "id": 37,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_37.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_37.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_37.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_37.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_37.mp3",
       "description": "باش نغير الاتجاه ليمن",
       "answer": [
@@ -810,9 +810,9 @@
     },
     {
       "id": 38,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_38.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_38.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_38.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_38.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_38.mp3",
       "description": "",
       "answer": [
@@ -830,9 +830,9 @@
     },
     {
       "id": 39,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_39.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_39.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_39.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_39.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_39.mp3",
       "description": "يمكن لي ندور",
       "answer": [
@@ -859,9 +859,9 @@
     },
     {
       "id": 40,
-      "image": "https://assets.conduire.ma/quizzes/quiz_78/quiz_78_40.jpg",
+      "image": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_78_40.jpg",
       "image_1": null,
-      "audio": "https://assets.conduire.ma/quizzes/quiz_78/quiz_s_78_40.mp3",
+      "audio": "https://codesiya9ati-media.pages.dev/quizzes/quiz_78/quiz_s_78_40.mp3",
       "mp3": "files/audio/quiz_78/quiz_s_78_40.mp3",
       "description": "",
       "answer": [

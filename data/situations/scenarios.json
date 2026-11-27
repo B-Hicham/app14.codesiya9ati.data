@@ -2,7 +2,7 @@
   {
     "id": "maw_01",
     "order": 1,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_01.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_01.jpg",
     "title_fr": "Sortie de garage",
     "title_ar": "الخروج من الكراج",
     "prompt_fr": "La voiture qui sort du garage a-t-elle la priorité pour s'insérer immédiatement ?",
@@ -18,7 +18,7 @@
   {
     "id": "maw_02",
     "order": 2,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_02.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_02.jpg",
     "title_fr": "Dépassement sur ligne discontinue",
     "title_ar": "التجاوز في خط متقطع",
     "prompt_fr": "La voiture bleue est-elle autorisée à dépasser la voiture rouge ?",
@@ -34,7 +34,7 @@
   {
     "id": "maw_03",
     "order": 3,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_03.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_03.jpg",
     "title_fr": "Dépassement sur ligne continue",
     "title_ar": "التجاوز في خط متصل",
     "prompt_fr": "La voiture blanche est-elle autorisée à dépasser la voiture verte dans cette situation ?",
@@ -50,7 +50,7 @@
   {
     "id": "maw_04",
     "order": 4,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_04.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_04.jpg",
     "title_fr": "Dépassement avec lignes doubles",
     "title_ar": "التجاوز مع خطوط مزدوجة",
     "prompt_fr": "La voiture bleue est-elle autorisée à dépasser la voiture rouge dans cette situation ?",
@@ -67,7 +67,7 @@
   {
     "id": "maw_05",
     "order": 5,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_05.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_05.jpg",
     "title_fr": "Dépassement avec ligne double",
     "title_ar": "التجاوز مع خط مزدوج",
     "prompt_fr": "La voiture jaune est-elle autorisée à dépasser la voiture bleue dans cette situation ?",
@@ -84,7 +84,7 @@
   {
     "id": "maw_06",
     "order": 6,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_06.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_06.jpg",
     "title_fr": "Dépassement multiple sur autoroute",
     "title_ar": "تجاوز عدة عربات في الطريق السيار",
     "prompt_fr": "Est-il autorisé de dépasser ces deux voitures en même temps sur cette chaussée ?",
@@ -100,7 +100,7 @@
   {
     "id": "maw_07",
     "order": 7,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_07.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_07.jpg",
     "title_fr": "Dépassement sur chaussée à double sens",
     "title_ar": "التجاوز في طريق ذو اتجاهين",
     "prompt_fr": "La voiture rouge et la voiture bleue sont-elles autorisées à dépasser en même temps sur cette chaussée ?",
@@ -116,7 +116,7 @@
   {
     "id": "maw_08",
     "order": 8,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_08.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_08.jpg",
     "title_fr": "Stationnement hors chaussée",
     "title_ar": "التوقف خارج قارعة الطريق",
     "prompt_fr": "La voiture rouge est-elle stationnée dans une position correcte ?",
@@ -130,7 +130,7 @@
   {
     "id": "maw_09",
     "order": 9,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_09.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_09.jpg",
     "title_fr": "Position d'arrêt correcte",
     "title_ar": "طريقة الوقوف الصحيحة",
     "prompt_fr": "La voiture jaune est-elle stationnée dans une position correcte ?",
@@ -144,7 +144,7 @@
   {
     "id": "maw_10",
     "order": 10,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_10.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_10.jpg",
     "title_fr": "Priorité en montée",
     "title_ar": "الأسبقية في العقبة",
     "prompt_fr": "Dans cette montée, qui doit céder le passage à l'autre ?",
@@ -160,7 +160,7 @@
   {
     "id": "maw_11",
     "order": 11,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_11.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_11.jpg",
     "title_fr": "Positionnement à l'intersection",
     "title_ar": "التموضع في ملتقى الطرق",
     "prompt_fr": "Ces deux voitures occupent-elles la voie appropriée pour tourner ?",
@@ -176,7 +176,7 @@
   {
     "id": "maw_12",
     "order": 12,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_12.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_12.jpg",
     "title_fr": "Positionnement dans les voies au virage",
     "title_ar": "التموضع في المسالك عند المنعرج",
     "prompt_fr": "Ces voitures sont-elles dans la voie appropriée pour changer de direction ?",
@@ -192,7 +192,7 @@
   {
     "id": "maw_13",
     "order": 13,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_13.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_13.jpg",
     "title_fr": "Priorité en carrefour",
     "title_ar": "الأسبقية في ملتقى طرق",
     "prompt_fr": "Qui a la priorité à ce carrefour, la voiture rouge ou la voiture jaune ?",
@@ -208,7 +208,7 @@
   {
     "id": "maw_14",
     "order": 14,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_14.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_14.jpg",
     "title_fr": "Priorité à droite au carrefour",
     "title_ar": "أسبقية اليمين في ملتقى طرق",
     "prompt_fr": "À ce carrefour, la voiture bleue a-t-elle la priorité pour passer en premier ?",
@@ -225,7 +225,7 @@
   {
     "id": "maw_15",
     "order": 15,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_15.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_15.jpg",
     "title_fr": "Ordre de passage au carrefour",
     "title_ar": "ترتيب المرور في ملتقى طرق",
     "prompt_fr": "Quel est l'ordre de passage de ces véhicules à ce carrefour ?",
@@ -243,7 +243,7 @@
   {
     "id": "maw_16",
     "order": 16,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_16.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_16.jpg",
     "title_fr": "Carrefour sans signalisation",
     "title_ar": "ملتقى طرق بدون علامات",
     "prompt_fr": "Dans ce carrefour sans aucun panneau, qui a la priorité pour passer en premier ?",
@@ -260,7 +260,7 @@
   {
     "id": "maw_17",
     "order": 17,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_17.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_17.jpg",
     "title_fr": "Carrefour sans signalisation",
     "title_ar": "ملتقى طرق بدون علامات",
     "prompt_fr": "Dans ce carrefour, qui a la priorité pour passer en premier ?",
@@ -277,7 +277,7 @@
   {
     "id": "maw_18",
     "order": 18,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_18.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_18.jpg",
     "title_fr": "Carrefour sans signalisation",
     "title_ar": "ملتقى طرق بدون علامات",
     "prompt_fr": "Dans ce carrefour sans aucun panneau, qui a la priorité et dans quel ordre les véhicules vont-ils passer ?",
@@ -294,7 +294,7 @@
   {
     "id": "maw_19",
     "order": 19,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_19.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_19.jpg",
     "title_fr": "Priorité au carrefour",
     "title_ar": "الأسبقية في ملتقى طرق",
     "prompt_fr": "Qui a la priorité de passage à ce carrefour ?",
@@ -311,7 +311,7 @@
   {
     "id": "maw_20",
     "order": 20,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_20.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_20.jpg",
     "title_fr": "Priorité de passage à l'intersection",
     "title_ar": "أسبقية المرور في ملتقى الطرق",
     "prompt_fr": "Dans cette intersection, qui a le droit de priorité pour passer en premier ?",
@@ -327,7 +327,7 @@
   {
     "id": "maw_21",
     "order": 21,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_21.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_21.jpg",
     "title_fr": "Ordre de passage à l'intersection",
     "title_ar": "ترتيب المرور في ملتقى الطرق",
     "prompt_fr": "Dans cette intersection, quel véhicule a la priorité pour passer en premier ?",
@@ -345,7 +345,7 @@
   {
     "id": "maw_22",
     "order": 22,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_22.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_22.jpg",
     "title_fr": "Priorité à l'intersection avec panneaux",
     "title_ar": "الأسبقية في ملتقى الطرق بالعلامات",
     "prompt_fr": "Dans cette intersection, qui a la priorité pour passer en premier ?",
@@ -363,7 +363,7 @@
   {
     "id": "maw_23",
     "order": 23,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_23.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_23.jpg",
     "title_fr": "Priorité à l'intersection avec véhicule de police",
     "title_ar": "الأسبقية في ملتقى الطرق مع سيارة شرطة",
     "prompt_fr": "Dans cette intersection, qui a le droit de priorité pour passer en premier ?",
@@ -380,7 +380,7 @@
   {
     "id": "maw_24",
     "order": 24,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_24.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_24.jpg",
     "title_fr": "Priorité à une intersection avec feux",
     "title_ar": "الأسبقية في ملتقى بالتشوير الضوئي",
     "prompt_fr": "Quels véhicules ont le droit de passer à cette intersection ?",
@@ -398,7 +398,7 @@
   {
     "id": "maw_25",
     "order": 25,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_25.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_25.jpg",
     "title_fr": "Intersection avec feu et panneau Stop",
     "title_ar": "ملتقى الطرق بالضوء وعلامة قف",
     "prompt_fr": "Si le feu tricolore est fonctionnel, devez-vous marquer l'arrêt au panneau Stop ?",
@@ -416,7 +416,7 @@
   {
     "id": "maw_26",
     "order": 26,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_26.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_26.jpg",
     "title_fr": "Intersection avec feu et signalisation",
     "title_ar": "ملتقى الطرق بالضوء والعلامة",
     "prompt_fr": "Si le feu tricolore est fonctionnel, dois-je appliquer la règle du panneau Cédez le passage ?",
@@ -434,7 +434,7 @@
   {
     "id": "maw_27",
     "order": 27,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_27.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_27.jpg",
     "title_fr": "Intersection avec agent de police",
     "title_ar": "ملتقى الطرق مع شرطي المرور",
     "prompt_fr": "À cette intersection, qui a le droit de passer immédiatement ?",
@@ -452,7 +452,7 @@
   {
     "id": "maw_28",
     "order": 28,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_28.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_28.jpg",
     "title_fr": "Intersection avec agent de police",
     "title_ar": "ملتقى الطرق مع شرطي المرور",
     "prompt_fr": "Qui a la priorité de passage à cette intersection ?",
@@ -471,7 +471,7 @@
   {
     "id": "maw_29",
     "order": 29,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_29.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_29.jpg",
     "title_fr": "Carrefour avec feux et panneau Stop",
     "title_ar": "ملتقى طرق بالضوء وعلامة قف",
     "prompt_fr": "Dans ce carrefour, quel est l'ordre de passage de ces véhicules ?",
@@ -490,7 +490,7 @@
   {
     "id": "maw_30",
     "order": 30,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_30.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_30.jpg",
     "title_fr": "Intersection avec feux tricolores",
     "title_ar": "ملتقى الطرق بالتشوير الضوئي",
     "prompt_fr": "La voiture jaune est-elle autorisée à continuer tout droit tandis que la voiture rouge doit s'arrêter ?",
@@ -507,7 +507,7 @@
   {
     "id": "maw_31",
     "order": 31,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_31.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_31.jpg",
     "title_fr": "Priorité au rond-point sans signalisation",
     "title_ar": "الأسبقية في مدار بدون علامات",
     "prompt_fr": "Dans ce rond-point sans aucun panneau, quel est l'ordre de passage des véhicules ?",
@@ -524,7 +524,7 @@
   {
     "id": "maw_32",
     "order": 32,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_32.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_32.jpg",
     "title_fr": "Priorité au rond-point avec panneau Stop",
     "title_ar": "الأسبقية في مدار مع علامة قف",
     "prompt_fr": "Dans ce rond-point, quels sont les véhicules qui ont la priorité pour passer en premier ?",
@@ -543,7 +543,7 @@
   {
     "id": "maw_33",
     "order": 33,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_33.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_33.jpg",
     "title_fr": "Priorité au rond-point avec signalisation",
     "title_ar": "الأسبقية في المدار مع علامة",
     "prompt_fr": "Dans ce rond-point, qui a la priorité, la voiture bleue ou la voiture blanche ?",
@@ -560,7 +560,7 @@
   {
     "id": "maw_34",
     "order": 34,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_34.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_34.jpg",
     "title_fr": "Priorité aux piétons à l'intersection",
     "title_ar": "أسبقية الراجلين في ملتقى الطرق",
     "prompt_fr": "La voiture bleue peut-elle continuer sa route immédiatement ou doit-elle attendre ?",
@@ -578,7 +578,7 @@
   {
     "id": "maw_35",
     "order": 35,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_35.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_35.jpg",
     "title_fr": "Dépassement par la droite",
     "title_ar": "التجاوز من جهة اليمين",
     "prompt_fr": "La voiture bleue a-t-elle le droit de dépasser la voiture verte par la droite ?",
@@ -592,7 +592,7 @@
   {
     "id": "maw_36",
     "order": 36,
-    "image": "https://assets.conduire.ma/mawaqif/images/maw_36.jpg",
+    "image": "https://codesiya9ati-media.pages.dev/situations/maw_36.jpg",
     "title_fr": "Insertion sur autoroute",
     "title_ar": "الاندماج في الطريق السيار",
     "prompt_fr": "Le véhicule bleu doit-il céder le passage au véhicule vert pour s'insérer sur l'autoroute ?",
